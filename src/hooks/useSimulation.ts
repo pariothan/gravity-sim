@@ -296,7 +296,7 @@ export function useSimulation() {
         .filter(ghost => currentTime - ghost.createdAt < GHOST_TRAIL_FADE_DURATION);
 
       // Update mass ellipsoid every 5 seconds when ellipsoid is shown
-      let updatedEllipsoid = prev.massEllipsoid;
+      const updatedEllipsoid = prev.massEllipsoid;
       if (showEllipsoid && !isCalculatingEllipsoid && currentTime - lastEllipsoidUpdateRef.current > prev.settings.ellipsoidUpdateInterval * 1000) {
         // Calculate new ellipsoid asynchronously to avoid blocking
         setIsCalculatingEllipsoid(true);

@@ -28,7 +28,7 @@ export class MassAnalysis {
 
     // Calculate center of mass
     let totalMass = 0;
-    let centerOfMass = { x: 0, y: 0, z: 0 };
+    const centerOfMass = { x: 0, y: 0, z: 0 };
 
     particles.forEach(particle => {
       totalMass += particle.mass;
