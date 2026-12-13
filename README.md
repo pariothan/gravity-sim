@@ -177,3 +177,6 @@ This simulator demonstrates key physics concepts:
 - **Contextual Help**: Inline descriptions and tooltips
 
 This gravity simulator represents a comprehensive implementation of real-time physics simulation with advanced visualization capabilities, making complex gravitational dynamics accessible and interactive for educational and research purposes.
+## Building
+
+GitHub Pages serves the built files in `docs/` at https://prosodic.net/gravity-sim/. After changing the source, run `npm install` once, then `npm run build`, and commit the updated `docs/` folder.
